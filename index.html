@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>miConvivencia — Gestiona la convivencia escolar</title>
+  <meta name="description" content="Plataforma digital integral para la gestión de la convivencia escolar en establecimientos educacionales chilenos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <rect width="28" height="28" rx="8" fill="#05b348"/>
+            <path d="M7 10h14M7 14h10M7 18h12" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">mi<span class="logo-accent">Convivencia</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+        <li><a href="#funcionalidades" class="nav-link">Funcionalidades</a></li>
+        <li><a href="#para-quien" class="nav-link">Para quién</a></li>
+        <li><a href="#como-funciona" class="nav-link">Cómo funciona</a></li>
+        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+      </ul>
+
+      <a href="https://plataforma.miconvivencia.cl" class="btn btn-nav-login" target="_blank" rel="noopener">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
+        Ingresar
+      </a>
+      <a href="#contacto" class="btn btn-primary nav-cta">Solicitar Demo</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ====== S1 — HERO ====== -->
+  <section class="hero" id="inicio">
+    <div class="hero-container">
+      <div class="hero-content fade-in">
+        <span class="hero-badge">✦ Plataforma para establecimientos chilenos</span>
+        <h1 class="hero-headline">
+          Gestiona la convivencia escolar de forma <span class="text-green">simple</span>, ordenada y efectiva.
+        </h1>
+        <p class="hero-subtitle">
+          miConvivencia es la plataforma que necesita tu equipo para registrar, hacer seguimiento y resolver situaciones de convivencia — cumpliendo los protocolos del Mineduc desde el primer día.
+        </p>
+        <div class="hero-ctas">
+          <a href="#contacto" class="btn btn-primary btn-lg">Solicitar una Demo</a>
+          <a href="#funcionalidades" class="btn btn-outline btn-lg">Conocer más</a>
+        </div>
+        <div class="hero-trust">
+          <span class="trust-item">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1l1.9 3.9 4.1.6-3 2.9.7 4.1L8 10.4l-3.7 1.9.7-4.1-3-2.9 4.1-.6L8 1z" fill="#05b348"/></svg>
+            Mineduc alineado
+          </span>
+          <span class="trust-item">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1l1.9 3.9 4.1.6-3 2.9.7 4.1L8 10.4l-3.7 1.9.7-4.1-3-2.9 4.1-.6L8 1z" fill="#05b348"/></svg>
+            Acceso desde cualquier dispositivo
+          </span>
+          <span class="trust-item">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 1l1.9 3.9 4.1.6-3 2.9.7 4.1L8 10.4l-3.7 1.9.7-4.1-3-2.9 4.1-.6L8 1z" fill="#05b348"/></svg>
+            Datos seguros
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-visual fade-in-delay">
+        <!-- App Dashboard Mockup -->
+        <div class="app-mockup">
+          <div class="app-chrome">
+            <div class="chrome-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <div class="chrome-url">convivenciaescuela.cl/dashboard</div>
+          </div>
+          <div class="app-body">
+            <div class="app-sidebar">
+              <div class="sidebar-brand">
+                <div class="sidebar-logo"></div>
+                <span>CE</span>
+              </div>
+              <div class="sidebar-menu">
+                <div class="sidebar-item active">
+                  <span class="si-icon">⊞</span><span>Dashboard</span>
+                </div>
+                <div class="sidebar-item">
+                  <span class="si-icon">⊕</span><span>Intervenciones</span>
+                </div>
+                <div class="sidebar-item">
+                  <span class="si-icon">◎</span><span>Seguimiento</span>
+                </div>
+                <div class="sidebar-item">
+                  <span class="si-icon">▦</span><span>Reuniones</span>
+                </div>
+                <div class="sidebar-item">
+                  <span class="si-icon">⊘</span><span>Protocolos</span>
+                </div>
+                <div class="sidebar-item">
+                  <span class="si-icon">◈</span><span>Reportes</span>
+                </div>
+              </div>
+            </div>
+            <div class="app-main">
+              <div class="app-header-bar">
+                <span class="app-page-title">Dashboard</span>
+                <div class="app-search-bar">
+                  <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="5" stroke="#999" stroke-width="2"/><path d="M11 11l3 3" stroke="#999" stroke-width="2" stroke-linecap="round"/></svg>
+                  <span>Buscar estudiante...</span>
+                </div>
+              </div>
+              <div class="app-stats-row">
+                <div class="app-stat green">
+                  <span class="stat-num">24</span>
+                  <span class="stat-label">Activos</span>
+                </div>
+                <div class="app-stat blue">
+                  <span class="stat-num">8</span>
+                  <span class="stat-label">Seguimiento</span>
+                </div>
+                <div class="app-stat teal">
+                  <span class="stat-num">3</span>
+                  <span class="stat-label">Hoy</span>
+                </div>
+              </div>
+              <div class="app-table">
+                <div class="app-table-head">
+                  <span>Estudiante</span><span>Situación</span><span>Estado</span>
+                </div>
+                <div class="app-table-row">
+                  <span>García, M.</span><span>Conducta</span>
+                  <span class="badge-green">Resuelto</span>
+                </div>
+                <div class="app-table-row">
+                  <span>López, J.</span><span>Bullying</span>
+                  <span class="badge-orange">En revisión</span>
+                </div>
+                <div class="app-table-row">
+                  <span>Muñoz, A.</span><span>Ausentismo</span>
+                  <span class="badge-blue">Seguimiento</span>
+                </div>
+                <div class="app-table-row">
+                  <span>Torres, K.</span><span>Conflicto</span>
+                  <span class="badge-green">Resuelto</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" fill="none" preserveAspectRatio="none">
+        <path d="M0 40 C360 80 1080 0 1440 40 L1440 80 L0 80 Z" fill="#f8f9fa"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ====== S2 — EL PROBLEMA ====== -->
+  <section class="section section-light" id="problema">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">El problema</span>
+        <h2>El registro manual ya no alcanza</h2>
+        <p class="section-subtitle">
+          Los equipos de convivencia escolar en Chile enfrentan diariamente una carga administrativa enorme: registros en papel, planillas Excel desactualizadas, actas de reuniones dispersas y protocolos que no siempre se cumplen de manera trazable.
+        </p>
+      </div>
+
+      <div class="problem-grid fade-in">
+        <div class="problem-card">
+          <div class="problem-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e74c3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15h6"/></svg>
+          </div>
+          <h3>Registros desorganizados</h3>
+          <p>Los incidentes, intervenciones y acuerdos quedan en cuadernos o archivos sueltos que nadie puede revisar fácilmente.</p>
+        </div>
+
+        <div class="problem-card">
+          <div class="problem-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e74c3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+          </div>
+          <h3>Falta de seguimiento real</h3>
+          <p>Una situación se registra, pero no hay forma ágil de hacer seguimiento al caso semanas después.</p>
+        </div>
+
+        <div class="problem-card">
+          <div class="problem-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e74c3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          </div>
+          <h3>Protocolos incompletos</h3>
+          <p>Cuando hay una situación grave, no siempre está claro qué protocolo aplicar ni quién debe actuar.</p>
+        </div>
+
+        <div class="problem-card">
+          <div class="problem-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e74c3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3>Sin visibilidad para la dirección</h3>
+          <p>Los directivos no tienen acceso en tiempo real al estado de los casos de convivencia del establecimiento.</p>
+        </div>
+
+        <div class="problem-card problem-card-wide">
+          <div class="problem-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#e74c3c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <h3>Tiempo perdido en papeleo</h3>
+          <p>El equipo gasta horas en digitalizar información que podría registrarse directamente en el momento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== S3 — QUÉ ES ====== -->
+  <section class="section section-white" id="que-es">
+    <div class="container">
+      <div class="que-es-grid">
+        <div class="que-es-content fade-in">
+          <span class="section-tag">Qué es</span>
+          <h2>Una plataforma hecha para la realidad chilena</h2>
+          <p class="body-text">
+            miConvivencia es un sistema de gestión integral para equipos de convivencia escolar. Fue diseñado específicamente para establecimientos educacionales chilenos, alineado con los marcos normativos del Ministerio de Educación y las necesidades reales de inspectores, coordinadores y directivos.
+          </p>
+          <p class="body-text">
+            Desde el registro de una intervención hasta la generación de un acta de reunión, todo queda documentado, trazado y disponible para quienes lo necesitan — en el momento en que lo necesitan.
+          </p>
+          <ul class="feature-list">
+            <li>
+              <span class="check-icon">✓</span>
+              Diseñado para establecimientos educacionales chilenos
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              Alineado con protocolos Mineduc
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              Acceso por roles: directivos, inspectores, profesores y coordinadores
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              Registro, seguimiento y reportes en un solo lugar
+            </li>
+            <li>
+              <span class="check-icon">✓</span>
+              Disponible desde cualquier dispositivo con conexión a internet
+            </li>
+          </ul>
+        </div>
+
+        <div class="que-es-visual fade-in-delay">
+          <div class="modules-preview">
+            <div class="module-chip green">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              Búsqueda
+            </div>
+            <div class="module-chip blue">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+              Intervenciones
+            </div>
+            <div class="module-chip cyan">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+              Seguimiento
+            </div>
+            <div class="module-chip teal">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              Reuniones
+            </div>
+            <div class="module-chip indigo">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Protocolos
+            </div>
+            <div class="module-chip mint">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+              Inspectoría
+            </div>
+            <div class="module-chip purple">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              Encuestas
+            </div>
+            <div class="module-chip slate">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+              Administración
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== S4 — FUNCIONALIDADES ====== -->
+  <section class="section section-light" id="funcionalidades">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Funcionalidades</span>
+        <h2>Todo lo que necesita tu equipo, integrado</h2>
+        <p class="section-subtitle">Ocho módulos diseñados para cubrir el ciclo completo de gestión de convivencia escolar.</p>
+      </div>
+
+      <div class="features-grid fade-in">
+        <div class="feature-card" style="--card-color: #05b348">
+          <div class="feature-icon" style="background: #05b34815; color: #05b348">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+          </div>
+          <h3>Búsqueda inteligente de estudiantes</h3>
+          <p>Encuentra a cualquier estudiante por RUT o nombre en segundos. Accede de inmediato a su historial de intervenciones, reuniones y reportes.</p>
+        </div>
+
+        <div class="feature-card" style="--card-color: #1375f5">
+          <div class="feature-icon" style="background: #1375f515; color: #1375f5">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+          </div>
+          <h3>Registro estructurado de intervenciones</h3>
+          <p>Documenta cada intervención paso a paso: tipo de situación, participantes, acciones tomadas y acuerdos. Todo con fecha, hora y responsable.</p>
+        </div>
+
+        <div class="feature-card" style="--card-color: #0fa6cc">
+          <div class="feature-icon" style="background: #0fa6cc15; color: #0fa6cc">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+          </div>
+          <h3>Seguimiento continuo de estudiantes</h3>
+          <p>Gestiona la lista de estudiantes en seguimiento activo. Agrega notas de evolución, actualiza el estado y mantén al equipo informado.</p>
+        </div>
+
+        <div class="feature-card" style="--card-color: #088d8d">
+          <div class="feature-icon" style="background: #088d8d15; color: #088d8d">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <h3>Reuniones y actas digitales</h3>
+          <p>Registra actas de reuniones incluyendo asistentes, acuerdos y compromisos. Gestiona visitas domiciliarias y encuentros con apoderados.</p>
+        </div>
+
+        <div class="feature-card" style="--card-color: #3f51b5">
+          <div class="feature-icon" style="background: #3f51b515; color: #3f51b5">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Gestión de protocolos</h3>
+          <p>Crea y administra protocolos de actuación para bullying, violencia, abuso y más. Aplica el protocolo correcto cuando más se necesita.</p>
+        </div>
+
+        <div class="feature-card" style="--card-color: #10ce98">
+          <div class="feature-icon" style="background: #10ce9815; color: #10ce98">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          </div>
+          <h3>Inspectoría y reportes de incidentes</h3>
+          <p>Los inspectores registran reportes directamente y notifican al equipo de coordinación. Estados: pendiente, en revisión, archivado.</p>
+        </div>
+
+        <div class="feature-card" style="--card-color: #ab2b9a">
+          <div class="feature-icon" style="background: #ab2b9a15; color: #ab2b9a">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+          </div>
+          <h3>Cuestionarios y encuestas internas</h3>
+          <p>Diseña encuestas para estudiantes o funcionarios. Recibe respuestas en línea y analiza los resultados para tomar decisiones informadas.</p>
+        </div>
+
+        <div class="feature-card" style="--card-color: #607d8b">
+          <div class="feature-icon" style="background: #607d8b15; color: #607d8b">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </div>
+          <h3>Administración completa del establecimiento</h3>
+          <p>Gestiona usuarios, perfiles y permisos. Registra funcionarios, estudiantes y cursos. Controla quién accede a qué información.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== S5 — PARA QUIÉN ====== -->
+  <section class="section section-white" id="para-quien">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Para quién es</span>
+        <h2>Diseñado para cada rol del equipo escolar</h2>
+        <p class="section-subtitle">Cada persona en tu establecimiento tiene acceso exactamente a lo que necesita, sin complejidad.</p>
+      </div>
+
+      <div class="roles-grid fade-in">
+        <div class="role-card">
+          <div class="role-avatar" style="background: linear-gradient(135deg, #05b348, #03a040)">C</div>
+          <div class="role-info">
+            <h3>Coordinador/a de Convivencia</h3>
+            <p>El centro de operaciones. Tiene visibilidad total de casos, seguimientos, protocolos y reuniones. Puede gestionar todos los módulos y generar reportes de estado.</p>
+          </div>
+        </div>
+
+        <div class="role-card">
+          <div class="role-avatar" style="background: linear-gradient(135deg, #1375f5, #0d63d4)">I</div>
+          <div class="role-info">
+            <h3>Inspector/a</h3>
+            <p>Registra incidentes directamente desde la plataforma, envía alertas al equipo de coordinación y hace seguimiento al estado de cada reporte.</p>
+          </div>
+        </div>
+
+        <div class="role-card">
+          <div class="role-avatar" style="background: linear-gradient(135deg, #0fa6cc, #0d94b8)">P</div>
+          <div class="role-info">
+            <h3>Profesor/a Jefe</h3>
+            <p>Accede al historial de sus estudiantes, visualiza los cursos a su cargo y registra observaciones relevantes para el seguimiento.</p>
+          </div>
+        </div>
+
+        <div class="role-card">
+          <div class="role-avatar" style="background: linear-gradient(135deg, #3f51b5, #3547a0)">D</div>
+          <div class="role-info">
+            <h3>Directivo / UTP</h3>
+            <p>Tiene visión ejecutiva del establecimiento: indicadores de convivencia, casos activos y estado general del clima escolar.</p>
+          </div>
+        </div>
+
+        <div class="role-card">
+          <div class="role-avatar" style="background: linear-gradient(135deg, #607d8b, #546e7a)">A</div>
+          <div class="role-info">
+            <h3>Administrador</h3>
+            <p>Gestiona la configuración del sistema: usuarios, permisos, cursos, funcionarios y datos del establecimiento.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== S6 — CÓMO FUNCIONA ====== -->
+  <section class="section section-light" id="como-funciona">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Cómo funciona</span>
+        <h2>En 3 pasos, tu equipo ya está operando</h2>
+      </div>
+
+      <div class="steps-container fade-in">
+        <div class="step-card">
+          <div class="step-number">01</div>
+          <div class="step-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#05b348" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          </div>
+          <h3>Configuración inicial</h3>
+          <p>Registramos tu establecimiento, cargamos los cursos, funcionarios y estudiantes. En pocos minutos, el sistema refleja la realidad de tu colegio.</p>
+        </div>
+
+        <div class="step-connector">
+          <svg width="40" height="16" viewBox="0 0 40 16" fill="none"><path d="M0 8h36M30 2l8 6-8 6" stroke="#05b348" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">02</div>
+          <div class="step-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#05b348" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+          </div>
+          <h3>Capacitación y onboarding</h3>
+          <p>Tu equipo accede a tutoriales integrados en la plataforma. Cada rol tiene un recorrido específico para aprender lo que necesita en el día a día.</p>
+        </div>
+
+        <div class="step-connector">
+          <svg width="40" height="16" viewBox="0 0 40 16" fill="none"><path d="M0 8h36M30 2l8 6-8 6" stroke="#05b348" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+
+        <div class="step-card">
+          <div class="step-number">03</div>
+          <div class="step-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#05b348" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2L15 22 11 13 2 9l20-7z"/></svg>
+          </div>
+          <h3>Operación diaria</h3>
+          <p>El equipo registra, hace seguimiento y gestiona la convivencia escolar directamente desde la plataforma — desde cualquier dispositivo, en cualquier momento.</p>
+        </div>
+      </div>
+
+      <!-- Video placeholder -->
+      <div class="video-placeholder fade-in">
+        <div class="video-play">
+          <div class="play-btn">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          </div>
+          <div class="video-text">
+            <span class="video-label">Ver demo en video</span>
+            <span class="video-duration">2-3 minutos · Recorrido completo de la plataforma</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== S6.5 — DIGITALIZACIÓN DE REGISTROS ====== -->
+  <section class="section section-digitize" id="digitalizacion">
+    <div class="container">
+      <div class="digitize-grid">
+
+        <div class="digitize-content fade-in">
+          <span class="section-tag tag-accent">Servicio de migración</span>
+          <h2>¿Tu establecimiento tiene años de registros en papel?</h2>
+          <p class="body-text" style="color: rgba(255,255,255,.75)">
+            No tienes que partir desde cero. Si tu colegio acumula carpetas, cuadernos o actas físicas de convivencia, nuestro equipo de operadores va a tu establecimiento, digitaliza esa información y la procesa para que quede disponible en la plataforma.
+          </p>
+          <p class="body-text" style="color: rgba(255,255,255,.75)">
+            El historial que antes existía solo en papel ahora es consultable, filtrable y trazable — como si siempre hubiera estado en el sistema.
+          </p>
+          <a href="#contacto" class="btn btn-white">Consultar por este servicio</a>
+        </div>
+
+        <div class="digitize-visual fade-in-delay">
+          <div class="digitize-flow">
+
+            <div class="dflow-step">
+              <div class="dflow-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              </div>
+              <div class="dflow-text">
+                <strong>Registros físicos</strong>
+                <span>Carpetas, cuadernos y actas históricas de tu establecimiento</span>
+              </div>
+            </div>
+
+            <div class="dflow-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </div>
+
+            <div class="dflow-step">
+              <div class="dflow-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 7h.01M11 7h6M7 11h.01M11 11h6"/></svg>
+              </div>
+              <div class="dflow-text">
+                <strong>Equipo en terreno</strong>
+                <span>Operadores van a tu colegio, capturan y estructuran cada registro</span>
+              </div>
+            </div>
+
+            <div class="dflow-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </div>
+
+            <div class="dflow-step dflow-step-accent">
+              <div class="dflow-icon accent">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10"/><path d="M12 6v6l4 2"/><path d="M18 2l4 4-4 4"/><path d="M22 2l-4 4"/></svg>
+              </div>
+              <div class="dflow-text">
+                <strong>Procesamiento inteligente</strong>
+                <span>La información se clasifica, valida y estructura automáticamente</span>
+              </div>
+              <span class="dflow-badge">Con autorización</span>
+            </div>
+
+            <div class="dflow-arrow">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="rgba(255,255,255,.3)" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+            </div>
+
+            <div class="dflow-step dflow-step-result">
+              <div class="dflow-icon result">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+              </div>
+              <div class="dflow-text">
+                <strong>Historial digital disponible</strong>
+                <span>Todo el historial en papel, ahora consultable en miConvivencia</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== S7 — IMPACTO Y RESULTADOS ====== -->
+  <section class="section section-dark" id="impacto">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag light">Impacto y resultados</span>
+        <h2 class="text-white">Lo que cambia cuando tienes todo en orden</h2>
+        <p class="section-subtitle light">Establecimientos que usan miConvivencia reportan mejoras concretas en su gestión cotidiana.</p>
+      </div>
+
+      <div class="metrics-grid fade-in">
+        <div class="metric-card">
+          <div class="metric-number" data-target="60" data-prefix="-" data-suffix="%">-60%</div>
+          <p>en tiempo dedicado a registro y documentación manual</p>
+        </div>
+        <div class="metric-card">
+          <div class="metric-number" data-target="80" data-prefix="+" data-suffix="%">+80%</div>
+          <p>de casos con seguimiento completado en el plazo definido</p>
+        </div>
+        <div class="metric-card">
+          <div class="metric-number" data-target="100" data-suffix="%">100%</div>
+          <p>de protocolos trazables y con historial de acciones</p>
+        </div>
+        <div class="metric-card">
+          <div class="metric-number" data-target="3" data-suffix="x">3x</div>
+          <p>más rápido el acceso al historial de un estudiante</p>
+        </div>
+        <div class="metric-card metric-wide">
+          <div class="metric-number">0</div>
+          <p>papeles perdidos: todo registrado digitalmente con fecha y responsable</p>
+        </div>
+      </div>
+
+      <div class="impact-quote fade-in">
+        <p>"El impacto más importante no se mide en números: es poder responder a tiempo ante una situación crítica, con toda la información disponible y el equipo alineado."</p>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ====== S9 — FAQ ====== -->
+  <section class="section section-light" id="faq">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-tag">Preguntas frecuentes</span>
+        <h2>Resolvemos tus dudas</h2>
+      </div>
+
+      <div class="faq-list fade-in">
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Es necesario instalar algo en los computadores del colegio?
+            <span class="faq-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>No. miConvivencia es una aplicación web. Solo necesitas un navegador actualizado y conexión a internet.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Cuánto tiempo tarda la implementación?
+            <span class="faq-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>La configuración inicial del establecimiento toma entre 1 y 3 días hábiles. La capacitación del equipo puede realizarse en una jornada.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Qué pasa con la información de los estudiantes? ¿Es segura?
+            <span class="faq-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí. Los datos están alojados en servidores seguros y el acceso está controlado por roles. Solo el personal autorizado puede ver la información de los estudiantes.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Se puede usar desde el celular?
+            <span class="faq-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí, la plataforma es accesible desde cualquier dispositivo con navegador: computador, tablet o smartphone.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Están alineados con los protocolos del Mineduc?
+            <span class="faq-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí. Los módulos de protocolos y registro están diseñados considerando los marcos normativos del Ministerio de Educación de Chile.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Qué tipos de establecimientos pueden usarlo?
+            <span class="faq-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>La plataforma está diseñada para colegios de cualquier dependencia: municipales, particulares subvencionados y particulares pagados.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            ¿Puedo gestionar varios establecimientos desde una sola cuenta?
+            <span class="faq-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 9l6 6 6-6"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí. Los administradores de DAEM o corporaciones municipales pueden gestionar múltiples establecimientos desde el mismo sistema.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== S10 — CONTACTO / CTA FINAL ====== -->
+  <section class="section section-white" id="contacto">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <span class="section-tag">Contacto</span>
+          <h2>¿Listo para ordenar la convivencia de tu establecimiento?</h2>
+          <p class="body-text">Agenda una demo gratuita y descubre cómo miConvivencia puede transformar el trabajo de tu equipo.</p>
+
+          <div class="contact-features">
+            <div class="contact-feature">
+              <div class="cf-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#05b348" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.77a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+              </div>
+              <span>Demo gratuita de 30 minutos</span>
+            </div>
+            <div class="contact-feature">
+              <div class="cf-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#05b348" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <span>Sin compromiso de contratación</span>
+            </div>
+            <div class="contact-feature">
+              <div class="cf-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#05b348" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg>
+              </div>
+              <span>Atención personalizada para tu establecimiento</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper fade-in-delay">
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre completo *</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required />
+              </div>
+              <div class="form-group">
+                <label for="cargo">Cargo *</label>
+                <select id="cargo" name="cargo" required>
+                  <option value="">Selecciona tu cargo</option>
+                  <option>Director/a</option>
+                  <option>Coordinador/a de Convivencia</option>
+                  <option>Inspector/a</option>
+                  <option>Jefe/a de UTP</option>
+                  <option>Administrador DAEM</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="establecimiento">Nombre del establecimiento *</label>
+              <input type="text" id="establecimiento" name="establecimiento" placeholder="Nombre de tu colegio" required />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="rbd">RBD</label>
+                <input type="text" id="rbd" name="rbd" placeholder="Rol Base de Datos" />
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono (opcional)</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+56 9 XXXX XXXX" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Correo electrónico *</label>
+              <input type="email" id="email" name="email" placeholder="tu@colegio.cl" required />
+            </div>
+
+            <div class="form-group">
+              <label for="mensaje">Mensaje (opcional)</label>
+              <textarea id="mensaje" name="mensaje" rows="3" placeholder="¿Alguna consulta adicional?"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              Solicitar Demo Gratuita
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <p class="form-note">Te contactaremos en menos de 24 horas hábiles.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#inicio" class="nav-logo">
+          <span class="logo-icon">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+              <rect width="28" height="28" rx="8" fill="#05b348"/>
+              <path d="M7 10h14M7 14h10M7 18h12" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="logo-text">mi<span class="logo-accent">Convivencia</span></span>
+        </a>
+        <p>Plataforma digital integral para la gestión de la convivencia escolar en Chile.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#funcionalidades">Funcionalidades</a></li>
+          <li><a href="#para-quien">Para quién es</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <ul>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            contacto@convivenciaescuela.cl
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.77a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21.73 16.92z"/></svg>
+            +56 9 XXXX XXXX
+          </li>
+          <li>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Santiago, Chile
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 miConvivencia. Todos los derechos reservados. Diseñado para establecimientos educacionales chilenos.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
